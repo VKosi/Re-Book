@@ -1,0 +1,29 @@
+Re-Books Project:
+
+Good Day this is my feedback on the task at hand . what i could do, what i could not and where to improve
+
+I created a simple react site with enough feature to show the workings of the required Rest API
+
+Done:
+-CRUD Operations (/Get , /Update, /Delete, /Create)
+-authentication using jwt
+-book inventory display regardless of auth or not
+-pseudonym user model
+
+Not Done:
+-images for books
+-portability(can be used on other OS besides Linux but with some intervention)(not dockerized)
+-api endpoints tests and query parameter searchable(everything is in the context of the site instead of the apis as standalones)
+
+Points Of Improvement:
+
+My Best Interpretation of the Task Is a Site and with choosing that path comes its own challenges
+-Better registration process and authentication
+-better security [hint : i have a hardcoded JWT secret :( ]
+-form validation and also regex implementation
+-data persistence with the use of a db instead of state memory(might be a little out of scope)
+-file modularity(all components are in one file , things like models can be seperated)
+
+...These go along with a whole raft of improvements i cant think of top of Mind due to time constraints . That in itself was a factor as i initially wanted to use a framework I'm not accustomed to before reverting to something i am comfortable with .
+
+None the less this was a fun task , it was refreshing for me personally and i appreciate the opportunity :)
