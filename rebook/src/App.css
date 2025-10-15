@@ -1,0 +1,19 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.books {
+  background: #ffffff00;
+  border: 2px solid #646cff;
+  border-radius: 16px;
+  padding: 2em;
+  box-shadow: 0 2px 8px rgba(100, 108, 255, 0.1);
+  text-align: center;
+}
+
+.card {
+  padding: 2em;
+}
